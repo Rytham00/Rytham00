@@ -1,21 +1,88 @@
-# 💫 About Me:
-🎓 High school student in India<br><br>🤖 Passionate about Artificial Intelligence, Machine Learning and Data Science.<br><br>💻 Skills: Python (basics), HTML and CSS.<br><br>🎯 Goals: Learn Data Science, contribute to open-source, and grow my technical portfolio<br>
 
+<p align="center">
+  <a href="https://github.com/RYTHAm00"><img src="https://capsule-render.vercel.app/api?type=rounded&color=0:0A0A0A,100:A21517&height=220&section=header&text=Your%20Name&fontSize=80&fontColor=FFFFFF&animation=fadeIn&fontAlignY=42&desc=Your%20Role%20%C2%B7%20Your%20Highlight&descSize=24&descAlignY=64" width="100%" alt="Rythamreet Kaur, Exploring Data, Code & Everything In Between" /></a>
+  <img src="https://readme-typing-svg.demolab.com?font=VT323&size=34&duration=2000&pause=1600&color=E5EE4E&background=0A0A0A&center=true&vCenter=true&width=854&height=64&lines=%3E+your+first+line.;%3E+your+first+line.;%3E+your+third+line." width="100%" alt="professionally curious. figuring it out as i go. building, breaking, learning, repeating." />
+</p>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Rythamreet) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:rytham900@gmail.com) 
+<p align="center">
+  <a href="www.linkedin.com/in/rytham00"><img src="https://img.shields.io/badge/LinkedIn-A21517?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="https://YOUR_PORTFOLIO_LINK"><img src="https://img.shields.io/badge/Portfolio-A21517?style=for-the-badge" alt="Portfolio" /></a>
+  <a href="mailto:Rytham900@gmail.com"><img src="https://img.shields.io/badge/Email-A21517?style=for-the-badge" alt="Email" /></a>
+</p>
 
-# 💻 Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Rytham00&theme=dark&hide_border=false&include_all_commits=false&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=Rytham00&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Rytham00&theme=dark&hide_border=false&include_all_commits=false&count_private=true&layout=compact)
+<p align="center">
+  <img src="https://img.shields.io/badge/number-what_it_means-ECBDD8?style=for-the-badge&labelColor=0A0A0A" alt="Highlight 1" />
+  <img src="https://img.shields.io/badge/number-what_it_means-ECBDD8?style=for-the-badge&labelColor=0A0A0A" alt="Highlight 2" />
+  <img src="https://img.shields.io/badge/number-what_it_means-ECBDD8?style=for-the-badge&labelColor=0A0A0A" alt="Highlight 3" />
+</p>
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Rytham00&limit=5&theme=dark&combine_all_yearly_contributions=true)
+## 🧬 about
 
----
-[![](https://komarev.com/ghpvc/?username=Rytham00&icon=0&color=0)](https://visitcount.itsvg.in)
+```python
+me = {
+    "does":     "Student exploring Data Science, AI & programming",
+    "based":    "Punjab, India",
+    "interests": [
+    "Data Science",
+    "Artificial Intelligence",
+    "Research"
+    ],
+    "currently": "building projects and figuring things out",
+    "outside_code": ["Reading", "Writing", "Exploring"],
+    "motto": "Curiosity first. Everything else follows."
+}
+```
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<details>
+<summary><b>🌱 how I got here. click for the short version</b></summary>
+<br />
+<table>
+  <tr><td><b>The beginning</b></td><td>Started exploring programming and learning Python fundamentals.</td></tr>
+  <tr><td><b>Exploring data</b></td><td>Worked with a personal habit-tracking dataset.</td></tr>
+  <tr><td><b>Learning Further</b></td><td>Explored applied data science through the BCG-X Simulation on Forage</td></tr>
+  <tr><td><b>Currently</b></td><td>Building technical skills, exploring AI, and developing independent projects.</td></tr>
+</table>
+</details>
+
+## 💼 learning & experience
+
+<table>
+  <tr>
+    <td width="36%" valign="top"><b>Data Science Job Simulation Participant</b><br /><sub>BCG-X via Forage· 2026</sub></td>
+    <td valign="top">Explored the work of a Data Scientist in a fictional company by predicting customer churn rates.</td>
+  </tr>
+</table>
+
+## 🚀 projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>☁️ <a href="https://PROJECT_LINK">Personal Habit Analysis</a></h3>
+      <sub><b>Python·Data Analysis </b></sub>
+      <p>Explored patterns in a self-collected habit-tracking dataset using Python and pandas in Google Colab. A beginner-friendly exploration of data collection, analysis, and interpreting everyday patterns.</p>
+      <p><code>Tool</code> <code>Tool</code> <code>Tool</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Exploring AI Transparency</h3>
+      <sub><b>Independent Research ·AI Ethics ·Ongoing </b></sub>
+      <p>Exploring the trade-offs between making artificial intelligence systems more understandable and the potential security risks of increased transparency.</p>
+      <p><code>Tool</code> <code>Tool</code></p>
+    </td>
+  </tr>
+</table>
+
+## 🧰 stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,ts,js,react,nodejs,postgres,docker,git,github,vscode,figma,notion&perline=14&theme=dark" alt="Tech stack" />
+</p>
+
+<p align="center">Currently exploring: Data Science ·AI </b></p>
+
+<p align="center">
+  <a href="mailto:Rytham900@gmail.com"><img src="https://img.shields.io/badge/say_hi-A21517?style=for-the-badge" alt="Email me" /></a>
+</p>
+
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rounded&color=0:A21517,100:0A0A0A&height=90&section=footer&text=your%20sign-off%20line&fontSize=30&fontColor=FFFFFF&fontAlignY=52" width="100%" alt="probably overthinking my next project." /></p>
+
