@@ -19,13 +19,13 @@
 ## 🧬 about
 ```python
 me = {
-      "does":     "Student exploring Data Science, AI & programming",
-      "based":    "Punjab, India",
+      "does": "Student exploring Data Science, AI & programming",
+      "based": "Punjab, India",
       "interests": [
-      "Data Science",
-      "Artificial Intelligence",
-      "Research"
-       ],
+                    "Data Science",
+                    "Artificial Intelligence",
+                    "Research"
+                     ],
     "currently": "building projects and figuring things out",
     "outside_code": ["Reading", "Writing", "Exploring"],
     "motto": "Curiosity first. Everything else follows."
