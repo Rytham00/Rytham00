@@ -11,9 +11,9 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/number-Learning-Python?style=for-the-badge&labelColor=0A0A0A" alt="Highlight 1" />
-  <img src="https://img.shields.io/badge/number-Exploring-Data_Science?style=for-the-badge&labelColor=0A0A0A" alt="Highlight 2" />
-  <img src="https://img.shields.io/badge/number-Unlimited-Curiosity?style=for-the-badge&labelColor=0A0A0A" alt="Highlight 3" />
+  <img src="https://img.shields.io/badge/Python-Learning--ECBDD8?style=for-the-badge&labelColor=0A0A0A" alt="Highlight 1" />
+  <img src="https://img.shields.io/badge/Data_Science-Exploring--ECBDD8?style=for-the-badge&labelColor=0A0A0A" alt="Highlight 2" />
+  <img src="https://img.shields.io/badge/Curiosity-Unlimited--ECBDD8?style=for-the-badge&labelColor=0A0A0A" alt="Highlight 3" />
 </p>
 
 ## 🧬 about
