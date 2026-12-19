@@ -1,6 +1,6 @@
 
 <p align="center">
-  <a href="https://github.com/RYTHAm00"><img src="https://capsule-render.vercel.app/api?type=rounded&color=0:0A0A0A,100:A21517&height=220&section=header&text=Rythamreet%20Kaur&fontSize=80&fontColor=FFFFFF&animation=fadeIn&fontAlignY=42&desc=Exploring%20Data%C2%20Code%20%26%20Everything%20In%20Between&descSize=24&descAlignY=64" width="100%" alt="Rythamreet Kaur" /></a>
+  <a href="https://github.com/RYTHAm00"><img src="https://capsule-render.vercel.app/api?type=rounded&color=0:0A0A0A,100:A21517&height=220&section=header&text=Rythamreet%20Kaur&fontSize=60&fontColor=FFFFFF&animation=fadeIn&fontAlignY=42&desc=Exploring%20Data%C2%20Code%20and%20Everything%20In%20Between&descSize=24&descAlignY=64" width="100%" alt="Rythamreet Kaur" /></a>
   <img src="https://readme-typing-svg.demolab.com?font=VT323&size=34&duration=2000&pause=1600&color=E5EE4E&background=0A0A0A&center=true&vCenter=true&width=854&height=64&lines=%3E+professionally+curious.;%3E+figuring+it+out+as+i+go.;%3E+building%2C+breaking%2C+learning%2C+repeating." width="100%" alt="Typing animation" />
 </p>
 
@@ -11,9 +11,9 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/number-what_it_means-ECBDD8?style=for-the-badge&labelColor=0A0A0A" alt="Highlight 1" />
-  <img src="https://img.shields.io/badge/number-what_it_means-ECBDD8?style=for-the-badge&labelColor=0A0A0A" alt="Highlight 2" />
-  <img src="https://img.shields.io/badge/number-what_it_means-ECBDD8?style=for-the-badge&labelColor=0A0A0A" alt="Highlight 3" />
+  <img src="https://img.shields.io/badge/number-Learning-Python?style=for-the-badge&labelColor=0A0A0A" alt="Highlight 1" />
+  <img src="https://img.shields.io/badge/number-Exploring-Data_Science?style=for-the-badge&labelColor=0A0A0A" alt="Highlight 2" />
+  <img src="https://img.shields.io/badge/number-Unlimited-Curiosity?style=for-the-badge&labelColor=0A0A0A" alt="Highlight 3" />
 </p>
 
 ## 🧬 about
@@ -74,7 +74,7 @@ me = {
 ## 🧰 stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,ts,js,react,nodejs,postgres,docker,git,github,vscode,figma,notion&perline=14&theme=dark" alt="Tech stack" />
+  <img src="https://skillicons.dev/icons?i=py,html,css,git,github,vscode&perline=14&theme=dark" alt="Tech stack" />
 </p>
 
 <p align="center">Currently exploring: Data Science ·AI </b></p>
